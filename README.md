@@ -1,3 +1,3 @@
 # akocar
 
-**Técnico Electrónico** - **Estudiante Universitario de Ingeniería Electrónica**
+**Técnico Electrónico** - **Estudiante Universitario de Ingeniería Electrónica** - *UTN*
